@@ -110,19 +110,10 @@
 
 ---
 
-## 📊 GitHub & LeetCode Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=neeraj2019041078&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=neeraj2019041078&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
-</p>
+## 📊 GitHub Activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=neeraj2019041078&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
-
-<p align="center">
-  <a href="https://leetcode.com/u/neerajv_21/"><img src="https://leetcard.jacoblin.cool/neerajv_21?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats"/></a>
 </p>
 
 ---
