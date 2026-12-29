@@ -33,7 +33,7 @@
 |------|---------|----------|
 | **Software Development Engineer** | Emergent (YC S24) | Sep 2025 – Present |
 | **Software Engineer** | Tosall India Pvt. Ltd. | May 2025 – Aug 2025 |
-| **Software Engineer** | PromptCloud | Aug 2023 – Oct 2024 |
+| **Software Engineer** | Deevia Software India Private Limited | Aug 2023 – Oct 2024 |
 | **Software Engineer Intern** | Google | May 2022 – Aug 2022 |
 
 ### ✨ Highlights
