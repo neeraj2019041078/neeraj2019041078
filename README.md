@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Neeraj Verma</h1>
-<h3 align="center">Software Engineer @ Emergent (YC S24) · AI Agents · LLMs · Full Stack · Ex-Google SWE Intern</h3>
+<h3 align="center">Software Engineer @ Emergent (YC S24) · AI Agents · LLMs · Full Stack · Ex-LimeChat SWE Intern</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Building+AI+Agents+%26+LLM+Automation;Full+Stack+%7C+React.js+%7C+Node.js+%7C+Python;Real-time+%26+Distributed+Systems+with+Kafka;1000%2B+DSA+problems+solved" alt="Typing SVG" />
@@ -21,7 +21,7 @@
 - 🚀 **Software Development Engineer at Emergent (YC S24)**, building **AI agents, LLM automation, distributed systems** and **real-time full-stack apps**
 - 🌍 Helped customers deploy **100+ applications** to production
 - 🧠 Hands-on with **LLM function/tool calling, RAG, MCP, Prompt Engineering, Apache Kafka, React.js, Node.js** and **Python**
-- 🎓 **Former Software Engineer Intern at Google** · B.Tech (ECE), MMMUT Gorakhpur
+- 🎓 **Former Software Engineering Intern at LimeChat** · B.Tech (ECE), MMMUT Gorakhpur
 - 🏆 Solved **1000+ DSA problems** in C++ · Global Rank **3831** among 19,000+ in a LeetCode Weekly Contest
 - 📍 Bengaluru, India · 📫 **neeraj708055@gmail.com**
 
@@ -34,7 +34,7 @@
 | **Software Development Engineer** | Emergent (YC S24) | Sep 2025 – Present |
 | **Software Engineer** | Tosall India Pvt. Ltd. | May 2025 – Aug 2025 |
 | **Software Engineer** | Deevia Software India Private Limited | Aug 2023 – Oct 2024 |
-| **Software Engineer Intern** | Google | May 2022 – Aug 2022 |
+| **Software Engineering Intern** | LimeChat | May 2022 – Aug 2022 |
 
 ### ✨ Highlights
 - 🤖 **Autonomous AI Agent** — OpenAI LLM + function/tool calling to handle Slack queries and run real-time DB operations across 3+ booking workflows, **cutting manual work by 60%**
