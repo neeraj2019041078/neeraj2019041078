@@ -50,7 +50,7 @@
 
 | Project | What it is | Stack |
 |---------|------------|-------|
-| [**Food-Delivery**](https://github.com/neeraj2019041078/Food-Delivery) | Full-stack food delivery app with AI features, Docker setup, tests and a GitHub Actions CI/CD pipeline | JavaScript · OpenAI · Docker · GitHub Actions |
+| [**Food-Delivery**](https://github.com/neeraj2019041078/Food-Delivery) | Full-stack food delivery app with AI features, tests and a GitHub Actions CI/CD pipeline | JavaScript · OpenAI · GitHub Actions |
 | [**code-time-tracker**](https://github.com/neeraj2019041078/code-time-tracker) | Privacy-first VS Code extension that tracks coding time per language — live status-bar timer + weekly report, 100% local | JavaScript · VS Code API |
 | [**OCR**](https://github.com/neeraj2019041078/OCR) | Python OCR app for real-time number detection from camera feeds | Python · OCR |
 | [**Browser_Voice_call**](https://github.com/neeraj2019041078/Browser_Voice_call) | Browser-based voice calling app (frontend + backend) | JavaScript |
@@ -102,7 +102,6 @@
 
 **Cloud, DevOps & Tools**<br/>
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
